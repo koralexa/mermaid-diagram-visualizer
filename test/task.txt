@@ -1,0 +1,1 @@
+Создай sequenceDiagram для логина: Клиент → API → БД. Клиент отправляет логин/пароль, API проверяет в БД, возвращает access token и refresh token. Затем отдельный сценарий обновления access token по refresh token.
